@@ -1,0 +1,29 @@
+/* создай три переменные:
+var myName = "..."
+let myAge = ...
+const myCity = "..."
+попробуй изменить их значения и посмотри, где JS выдаёт ошибку. */
+
+var myName = "Anhelina";
+let myAge = 19;
+const myCity = "Kharkiv";
+
+myName = "NotAnhelina";
+myAge = 199;
+myCity = "NotKharkiv";
+
+/*Ошибка при изменении const myCity так как значение const нельзя менять:
+
+myCity = "NotKharkiv";
+       ^
+
+TypeError: Assignment to constant variable.
+    at Object.<anonymous> (d:\FrontEnd\JSLearning_FirstPart\task1.js:12:8)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 */
